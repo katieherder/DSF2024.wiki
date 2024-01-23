@@ -1,3 +1,6 @@
+## Prompts
+Following the [Rose/Bud/Thorn model](https://stormboard.com/blog/how-to-use-the-rose-bud-and-thorn-design-thinking-template):
+
 Here is how the **rose/bud/thorn** learning model works:
 
 
