@@ -1,3 +1,12 @@
+Here is how the **rose/bud/thorn** learning model works:
+
+
+* **Identify roses**. What went well? What did you enjoy? What were you proud of?
+* **Identify thorns**. What challenges did you face? What could have been done better? What did you learn from your mistakes?
+* **Identify buds**. What opportunities are there for growth? What are you curious about? What new things would you like to try?
+
+****
+
 The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
 
 ### Bud:
