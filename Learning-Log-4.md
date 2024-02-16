@@ -1,5 +1,5 @@
 # DSF Spring 2024 Learner Log Entry #4
-![]()
+![](https://images.pexels.com/photos/357514/pexels-photo-357514.jpeg)
 
 ## Prompts
 Following the [Rose/Bud/Thorn model](https://stormboard.com/blog/how-to-use-the-rose-bud-and-thorn-design-thinking-template):
@@ -29,4 +29,4 @@ Write anything that you think would be important for YOU later on.
 
 ****
 DSF Spring 2024
-Last edit: 2/13/24
+Last edit: 2/16/24
