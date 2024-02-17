@@ -25,6 +25,7 @@ Something that was challenging that could be worked on, such as anything that wa
 ### Additional thought
 Write anything that you think would be important for YOU later on.
 
+I know how imperative it is to improve clarity, completeness, accuracy, and organization in my research documentation. I am usually a bit chaotic, so I am really trying to change my ways and embrace better practices! 
 
 
 ****
