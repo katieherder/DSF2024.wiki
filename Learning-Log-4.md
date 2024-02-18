@@ -25,6 +25,8 @@ Something that was challenging that could be worked on, such as anything that wa
 
 I'm still having some trouble creating the GitHub website. I will need to review the FOSS recording once it is available. 
 
+EDIT: Figured it out, my site is now live!
+
 ### Additional thought
 Write anything that you think would be important for YOU later on.
 
@@ -33,4 +35,4 @@ I know how imperative it is to improve clarity, completeness, accuracy, and orga
 
 ****
 DSF Spring 2024
-Last edit: 2/17/24
+Last edit: 2/18/24
