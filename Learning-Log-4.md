@@ -18,9 +18,12 @@ The highlight from the previous FOSS session, such as something you found partic
 ### Bud:
 Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
 
+I'm really excited to get more comfortable using Git through my local device and pushing changes through SSH!
 
 ### Thorn:
 Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
+
+I'm still having some trouble creating the GitHub website. I will need to review the FOSS recording once it is available. 
 
 ### Additional thought
 Write anything that you think would be important for YOU later on.
@@ -30,4 +33,4 @@ I know how imperative it is to improve clarity, completeness, accuracy, and orga
 
 ****
 DSF Spring 2024
-Last edit: 2/16/24
+Last edit: 2/17/24
