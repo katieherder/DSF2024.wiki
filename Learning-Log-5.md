@@ -1,5 +1,5 @@
 # DSF Spring 2024 Learner Log Entry #5
-![](https://upload.wikimedia.org/wikipedia/commons/f/f4/Git_session.svg)
+![](https://upload.wikimedia.org/wikipedia/commons/d/d8/Tundra_Swan_-_8_flying_together_%2824503029572%29.jpg)
 
 ## Prompts
 Following the [Rose/Bud/Thorn model](https://stormboard.com/blog/how-to-use-the-rose-bud-and-thorn-design-thinking-template):
@@ -33,4 +33,4 @@ I would like to review git functions and get some practice making pulls from my 
 
 ****
 DSF Spring 2024
-Last edit: 2/26/24
+Last edit: 3/11/24
