@@ -1,5 +1,5 @@
 # DSF Spring 2024 Learner Log Entry #9
-![](https://upload.wikimedia.org/wikipedia/commons/c/c8/MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg)
+<a title="Petar Milošević, CC BY-SA 4.0 &lt;https://creativecommons.org/licenses/by-sa/4.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:MSC_HARMONY_III_(container_ship,_2006)_in_Port_Koper_(SIKOP,_2024).jpg"><img width="512" alt="MSC HARMONY III (container ship, 2006) in Port Koper (SIKOP, 2024)" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/MSC_HARMONY_III_%28container_ship%2C_2006%29_in_Port_Koper_%28SIKOP%2C_2024%29.jpg/512px-MSC_HARMONY_III_%28container_ship%2C_2006%29_in_Port_Koper_%28SIKOP%2C_2024%29.jpg"></a>
 
 ## Prompts
 Following the [Rose/Bud/Thorn model](https://stormboard.com/blog/how-to-use-the-rose-bud-and-thorn-design-thinking-template):
