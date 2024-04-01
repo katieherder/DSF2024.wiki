@@ -18,16 +18,17 @@ The highlight from the previous FOSS session, such as something you found partic
 ### Bud:
 Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
 
-
+It was fun to learn about containers. 
 
 ### Thorn:
 Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
 
-
+Again, it sometimes takes me a while to get used to new software. It will probably be a challenge working with Docker for a while!
 
 ### Additional thought
 Write anything that you think would be important for YOU later on.
 
+I think getting used to working with containers will be important in my career, as very likely I'll need to run an analyses on a remote platform.
 
 
 ****
