@@ -1,5 +1,5 @@
 # DSF Spring 2024 Learner Log Entry #11
-![]()
+![](https://upload.wikimedia.org/wikipedia/commons/4/42/GalvesLocherbach_-_Low_resolution.gif)
 
 ## Prompts
 Following the [Rose/Bud/Thorn model](https://stormboard.com/blog/how-to-use-the-rose-bud-and-thorn-design-thinking-template):
