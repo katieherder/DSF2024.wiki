@@ -17,14 +17,15 @@ The highlight from the previous FOSS session, such as something you found partic
 
 ### Bud:
 Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+Today's FOSS+ session was led by Chris Reidy on the HPC. I am really looking forward to utilizing the HPC. It is a very impressive system!
 
 ### Thorn:
 Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
-
+I think it will be challenging to run jobs. Sometimes something may not be correct and return and error after long processing times.
 
 ### Additional thought
 Write anything that you think would be important for YOU later on.
-
+I think I will need to practice running jobs and to get the hand of it!
 
 ****
 DSF Spring 2024
